@@ -196,6 +196,11 @@ footer img{
         width: 75px;
         height: 75px;
     }
+    #Bio{
+        
+        justify-content: justify;
+        
+    }
     .personnageSelectionne{
         width: 75vw;
     }
@@ -206,13 +211,10 @@ footer img{
         width: 75px;
         height: 75px;
     }
-    #Bio{
-        width: 97%;
-    }
     #PorfilFrieden, #PorfilLeo, #PorfilFALL, #PorfilCoisabafe{
         width: 75px;
         height: 75px;
-}
+    }
     .ContenantClassPerssonages{
         width: 80vw;
     }
