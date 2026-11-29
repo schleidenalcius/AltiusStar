@@ -196,12 +196,18 @@ footer img{
         width: 75px;
         height: 75px;
     }
+    .personnageSelectionne{
+        width: 75vw;
+    }
     .missions p{
         width: 80vw;
     }
     .unFooterPersonnage img{
         width: 75px;
         height: 75px;
+    }
+    .ContenantClassPerssonages{
+        width: 80vw;
     }
     .ContenantPersonnages{
         margin-bottom: 30%;
