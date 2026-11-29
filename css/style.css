@@ -15,7 +15,7 @@
 
     --largeur-case:5vw;
     --hauteur-case:5vw;
-    --largeur-contenantPersonnage:70vw;
+    --largeur-contenantPersonnage:50vw;
     --hauteur-contenantPersonnage:30vh;
   
 }
@@ -41,9 +41,48 @@ a{
     text-decoration: none;
     margin-right:20px;
 }
-.caseAvenir {    
+.toutAccueil{
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+    margin-bottom: 20vh;
+}
+#PremieresInfosAccueil{
+    display: flex;
+    gap: 5vh;
+    width: 50vw;
+    margin-left: auto;
+    margin-right: auto;
+}
+.personnageSelectionne{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40vw;
+    border-radius: 20px 20px 10px 10px;
+    background-color: var(--vert-lime);
+}
+.ContenantClassPerssonages{
+    display: flex;
+    gap: 10vw;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50vw;
+    height: 35vh;
+    justify-content: center;
+    background-color: var(--vert-de-pousse);
     border-radius: 10px;
     border: var(--vert-sombre) 2px solid;
+}
+.caseAvenir {  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  
+    border-radius: 10px;
+    border: var(--vert-sombre) 2px solid;
+    background-color: var(--beige);
     width: 100px;
     height: 100px; 
     object-fit: cover;
@@ -51,16 +90,20 @@ a{
 
 .ContenantPersonnages {
     display: flex;
-    gap:10vw;
+    gap:5vw;
     margin-left: auto;
     margin-right: auto;
     width: var(--largeur-contenantPersonnage);
     height:var(--hauteur-contenantPersonnage);
     justify-content: center;
-    background-color: var(--vert-de-pousse);
     border-radius: 10px;
-    border: var(--vert-sombre) 2px solid;
     margin-top: 3vh;
+}
+#PorfilFrieden, #PorfilLeo, #PorfilFALL, #PorfilCoisabafe{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    object-fit: cover;
 }
 .logo{
     text-align: center;
@@ -132,6 +175,9 @@ footer img{
     }
     .missions p{
         width: 60vw;
+    }
+    #PremieresInfosAccueil{
+        flex-direction: column;
     }
 }
 
