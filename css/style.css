@@ -196,10 +196,26 @@ footer img{
         width: 75px;
         height: 75px;
     }
+    #PremieresInfosAccueil{
+        width: 100%;
+        align-items: center;
+    }
+    #contenuBio{
+        display: flex;
+        width: 100%;
+        max-width: 300px;   
+        justify-content: center;
+        box-sizing: border-box;
+    }
     #Bio{
-        
-        justify-content: justify;
-        
+        width: 100%;
+    }
+    #Bio p{
+        margin: 0 auto; 
+        width: 100%;
+        max-width: 300px;
+        text-align: center;
+        box-sizing: border-box;
     }
     .personnageSelectionne{
         width: 75vw;
